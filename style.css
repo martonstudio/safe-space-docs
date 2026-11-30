@@ -1,0 +1,4 @@
+body{font:16px/1.6 -apple-system,"Helvetica Neue",Arial,sans-serif;max-width:680px;margin:48px auto;padding:0 20px;color:#1d1d1f;background:#fff}
+h1{font-size:28px;margin:0 0 4px}h2{font-size:19px;margin-top:32px}p.sub{color:#6e6e73;margin-top:0}a{color:#0071e3}
+nav a{margin-right:16px}footer{margin-top:48px;color:#6e6e73;font-size:14px}
+@media (prefers-color-scheme:dark){body{background:#111;color:#f5f5f7}p.sub,footer{color:#98989d}a{color:#2997ff}}
